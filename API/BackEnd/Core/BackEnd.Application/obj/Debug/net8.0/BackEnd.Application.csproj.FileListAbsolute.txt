@@ -1,0 +1,15 @@
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\bin\Debug\net8.0\BackEnd.Application.deps.json
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\bin\Debug\net8.0\BackEnd.Application.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\bin\Debug\net8.0\BackEnd.Application.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\obj\Debug\net8.0\BackEnd.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\obj\Debug\net8.0\BackEnd.Application.AssemblyInfoInputs.cache
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\obj\Debug\net8.0\BackEnd.Application.AssemblyInfo.cs
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\obj\Debug\net8.0\BackEnd.Application.csproj.CoreCompileInputs.cache
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\obj\Debug\net8.0\BackEnd.Application.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\obj\Debug\net8.0\refint\BackEnd.Application.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\obj\Debug\net8.0\BackEnd.Application.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\obj\Debug\net8.0\ref\BackEnd.Application.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\bin\Debug\net8.0\BackEnd.Domain.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\bin\Debug\net8.0\BackEnd.Domain.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\obj\Debug\net8.0\BackEnd.Application.csproj.AssemblyReference.cache
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Application\obj\Debug\net8.0\BackEnd..6C3C1BF9.Up2Date

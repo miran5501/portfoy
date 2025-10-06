@@ -1,0 +1,17 @@
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\bin\Debug\net8.0\BackEnd.Mapper.deps.json
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\bin\Debug\net8.0\BackEnd.Mapper.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\bin\Debug\net8.0\BackEnd.Mapper.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\bin\Debug\net8.0\BackEnd.Application.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\bin\Debug\net8.0\BackEnd.Domain.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\bin\Debug\net8.0\BackEnd.Application.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\bin\Debug\net8.0\BackEnd.Domain.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\obj\Debug\net8.0\BackEnd.Mapper.csproj.AssemblyReference.cache
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\obj\Debug\net8.0\BackEnd.Mapper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\obj\Debug\net8.0\BackEnd.Mapper.AssemblyInfoInputs.cache
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\obj\Debug\net8.0\BackEnd.Mapper.AssemblyInfo.cs
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\obj\Debug\net8.0\BackEnd.Mapper.csproj.CoreCompileInputs.cache
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\obj\Debug\net8.0\BackEnd..5E0B1770.Up2Date
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\obj\Debug\net8.0\BackEnd.Mapper.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\obj\Debug\net8.0\refint\BackEnd.Mapper.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\obj\Debug\net8.0\BackEnd.Mapper.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\BackEnd.Mapper\obj\Debug\net8.0\ref\BackEnd.Mapper.dll

@@ -1,0 +1,11 @@
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\bin\Debug\net8.0\BackEnd.Domain.deps.json
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\bin\Debug\net8.0\BackEnd.Domain.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\bin\Debug\net8.0\BackEnd.Domain.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\obj\Debug\net8.0\BackEnd.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\obj\Debug\net8.0\BackEnd.Domain.AssemblyInfoInputs.cache
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\obj\Debug\net8.0\BackEnd.Domain.AssemblyInfo.cs
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\obj\Debug\net8.0\BackEnd.Domain.csproj.CoreCompileInputs.cache
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\obj\Debug\net8.0\BackEnd.Domain.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\obj\Debug\net8.0\refint\BackEnd.Domain.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\obj\Debug\net8.0\BackEnd.Domain.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Core\BackEnd.Domain\obj\Debug\net8.0\ref\BackEnd.Domain.dll

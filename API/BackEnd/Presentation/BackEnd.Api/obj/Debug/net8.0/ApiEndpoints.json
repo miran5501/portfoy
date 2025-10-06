@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "BackEnd.Api.Controllers.ProjectController",
+    "Method": "CreateProject",
+    "RelativePath": "api/Project/CreateProject",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BackEnd.Application.Features.NewFolder.Projects.Command.CreateProject.CreateProjectCommandRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BackEnd.Api.Controllers.ProjectController",
+    "Method": "GetAllPrjects",
+    "RelativePath": "api/Project/GetAllPrjects",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

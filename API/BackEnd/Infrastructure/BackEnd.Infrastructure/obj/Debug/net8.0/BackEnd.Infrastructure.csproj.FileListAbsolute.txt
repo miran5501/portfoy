@@ -1,0 +1,11 @@
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\bin\Debug\net8.0\BackEnd.Infrastructure.deps.json
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\bin\Debug\net8.0\BackEnd.Infrastructure.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\bin\Debug\net8.0\BackEnd.Infrastructure.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\obj\Debug\net8.0\BackEnd.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\obj\Debug\net8.0\BackEnd.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\obj\Debug\net8.0\BackEnd.Infrastructure.AssemblyInfo.cs
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\obj\Debug\net8.0\BackEnd.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\obj\Debug\net8.0\BackEnd.Infrastructure.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\obj\Debug\net8.0\refint\BackEnd.Infrastructure.dll
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\obj\Debug\net8.0\BackEnd.Infrastructure.pdb
+C:\Users\miran\Desktop\FormSayfası\API\BackEnd\Infrastructure\BackEnd.Infrastructure\obj\Debug\net8.0\ref\BackEnd.Infrastructure.dll

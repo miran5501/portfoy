@@ -1,0 +1,979 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\queries\\getallprojects\\getallprojectsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\queries\\getallprojects\\getallprojectsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\queries\\getallprojects\\getallprojectsqueryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\queries\\getallprojects\\getallprojectsqueryresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\queries\\getallprojects\\getallprojectsqueryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\queries\\getallprojects\\getallprojectsqueryrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\command\\deleteproject\\deleteprojectcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\command\\deleteproject\\deleteprojectcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\command\\updateproject\\updateprojectcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\command\\updateproject\\updateprojectcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\command\\createproject\\createprojectcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\command\\createproject\\createprojectcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\command\\updateproject\\updateprojectcommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\command\\updateproject\\updateprojectcommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\command\\updateproject\\updateprojectcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\command\\updateproject\\updateprojectcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\command\\deleteproject\\deleteprojectcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\command\\deleteproject\\deleteprojectcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\command\\deleteproject\\deleteprojectcommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\command\\deleteproject\\deleteprojectcommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\command\\createproject\\createprojectcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\command\\createproject\\createprojectcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\features\\newfolder\\projects\\command\\createproject\\createprojectcommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\features\\newfolder\\projects\\command\\createproject\\createprojectcommandrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1037213-B90B-44B1-B5DD-7C5C8BF3CE6D}|BackEnd.Mapper\\BackEnd.Mapper.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\backend.mapper\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1037213-B90B-44B1-B5DD-7C5C8BF3CE6D}|BackEnd.Mapper\\BackEnd.Mapper.csproj|solutionrelative:backend.mapper\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\exceptions\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\exceptions\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\beheviors\\fluentvalidationbehevior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\beheviors\\fluentvalidationbehevior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\exceptions\\configureexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\exceptions\\configureexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\presentation\\backend.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|solutionrelative:presentation\\backend.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\exceptions\\exceptionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\exceptions\\exceptionmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\entities\\filedownloadlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\entities\\filedownloadlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\common\\ientitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\common\\ientitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\common\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\common\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\entities\\projectfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\entities\\projectfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1037213-B90B-44B1-B5DD-7C5C8BF3CE6D}|BackEnd.Mapper\\BackEnd.Mapper.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\backend.mapper\\automapper\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1037213-B90B-44B1-B5DD-7C5C8BF3CE6D}|BackEnd.Mapper\\BackEnd.Mapper.csproj|solutionrelative:backend.mapper\\automapper\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\interfaces\\automapper\\imapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\interfaces\\automapper\\imapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\presentation\\backend.api\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|solutionrelative:presentation\\backend.api\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\repositories\\writerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\repositories\\writerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\interfaces\\repositories\\iwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\interfaces\\repositories\\iwriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\migrations\\20250918170117_ilk-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\migrations\\20250918170117_ilk-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\presentation\\backend.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|solutionrelative:presentation\\backend.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Migrations\\20250918165656_update1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\BackEnd.Persistence\\Migrations\\20250918165656_update1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\backend.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\backend.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\configurations\\projectteknolojiconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\configurations\\projectteknolojiconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\configurations\\formentryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\configurations\\formentryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\configurations\\projectconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\configurations\\projectconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\configurations\\projectfileconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\configurations\\projectfileconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\configurations\\projectimageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\configurations\\projectimageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\configurations\\teknolojiconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\configurations\\teknolojiconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\entities\\teknoloji.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\entities\\teknoloji.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\entities\\projectteknoloji.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\entities\\projectteknoloji.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\entities\\projectimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\entities\\projectimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\entities\\formentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\entities\\formentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31D7C36E-D518-4E29-BC3C-5B0994EFDB24}|Core\\BackEnd.Domain\\BackEnd.Domain.csproj|solutionrelative:core\\backend.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\unitofworks\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\unitofworks\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\interfaces\\unitofworks\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\interfaces\\unitofworks\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\repositories\\readrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\repositories\\readrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\core\\backend.application\\interfaces\\repositories\\ireadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55C4159F-2269-4F47-A382-2E6F9036F3B9}|Core\\BackEnd.Application\\BackEnd.Application.csproj|solutionrelative:core\\backend.application\\interfaces\\repositories\\ireadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\infrastructure\\backend.persistence\\configurations\\filedownloadlogconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3831BCB7-CDDB-48AA-822D-F3E540BFC1DC}|Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj|solutionrelative:infrastructure\\backend.persistence\\configurations\\filedownloadlogconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Migrations\\20250917110351_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\BackEnd.Persistence\\Migrations\\20250917110351_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\presentation\\backend.api\\appsettings.producation.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|solutionrelative:presentation\\backend.api\\appsettings.producation.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\presentation\\backend.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|solutionrelative:presentation\\backend.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\presentation\\backend.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|solutionrelative:presentation\\backend.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|c:\\users\\miran\\desktop\\formsayfas\u0131\\api\\backend\\presentation\\backend.api\\backend.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{76DDFC82-F7A4-4842-8F35-BE75DDBDC86D}|Presentation\\BackEnd.Api\\BackEnd.Api.csproj|solutionrelative:presentation\\backend.api\\backend.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetAllProjectsQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryHandler.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryHandler.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryHandler.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryHandler.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T11:29:28.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetAllProjectsQueryResponse.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryResponse.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryResponse.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryResponse.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T11:28:54.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetAllProjectsQueryRequest.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryRequest.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryRequest.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryRequest.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Queries\\GetAllProjects\\GetAllProjectsQueryRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T11:28:33.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeleteProjectCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandValidator.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandValidator.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandValidator.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:48:47.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateProjectCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandValidator.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandValidator.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandValidator.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandValidator.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:48:36.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateProjectCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandValidator.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandValidator.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandValidator.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T20:54:07.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateProjectCommandRequest.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandRequest.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandRequest.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandRequest.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:45:36.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateProjectCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandHandler.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandHandler.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\UpdateProject\\UpdateProjectCommandHandler.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:45:43.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeleteProjectCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandHandler.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandHandler.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T18:03:58.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteProjectCommandRequest.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandRequest.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandRequest.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandRequest.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\DeleteProject\\DeleteProjectCommandRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T18:03:27.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateProjectCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandHandler.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandHandler.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandHandler.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:10:44.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateProjectCommandRequest.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandRequest.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandRequest.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandRequest.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Features\\NewFolder\\Projects\\Command\\CreateProject\\CreateProjectCommandRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:09:03.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Registration.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Registration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Registration.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Registration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T11:50:07.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\BackEnd.Mapper\\Registration.cs",
+              "RelativeDocumentMoniker": "BackEnd.Mapper\\Registration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\BackEnd.Mapper\\Registration.cs",
+              "RelativeToolTip": "BackEnd.Mapper\\Registration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T14:02:53.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\Project.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Entities\\Project.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\Project.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Entities\\Project.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T14:40:39.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Exceptions\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Exceptions\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Exceptions\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Exceptions\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwCAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T10:20:14.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FluentValidationBehevior.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Beheviors\\FluentValidationBehevior.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Beheviors\\FluentValidationBehevior.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Beheviors\\FluentValidationBehevior.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Beheviors\\FluentValidationBehevior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T20:41:16.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ConfigureExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Exceptions\\ConfigureExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Exceptions\\ConfigureExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Exceptions\\ConfigureExceptionMiddleware.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Exceptions\\ConfigureExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T11:23:03.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\BackEnd.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\Program.cs",
+              "RelativeToolTip": "Presentation\\BackEnd.Api\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIBJwCYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T21:07:25.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ExceptionModel.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Exceptions\\ExceptionModel.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Exceptions\\ExceptionModel.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Exceptions\\ExceptionModel.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Exceptions\\ExceptionModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T11:13:26.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IEntityBase.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Common\\IEntityBase.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Common\\IEntityBase.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Common\\IEntityBase.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Common\\IEntityBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:49:05.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EntityBase.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Common\\EntityBase.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Common\\EntityBase.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Common\\EntityBase.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Common\\EntityBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T13:51:32.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProjectFile.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\ProjectFile.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Entities\\ProjectFile.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\ProjectFile.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Entities\\ProjectFile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T22:44:59.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FileDownloadLog.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\FileDownloadLog.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Entities\\FileDownloadLog.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\FileDownloadLog.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Entities\\FileDownloadLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T22:45:26.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\BackEnd.Mapper\\AutoMapper\\Mapper.cs",
+              "RelativeDocumentMoniker": "BackEnd.Mapper\\AutoMapper\\Mapper.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\BackEnd.Mapper\\AutoMapper\\Mapper.cs",
+              "RelativeToolTip": "BackEnd.Mapper\\AutoMapper\\Mapper.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T13:39:09.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IMapper.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Interfaces\\AutoMapper\\IMapper.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Interfaces\\AutoMapper\\IMapper.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Interfaces\\AutoMapper\\IMapper.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Interfaces\\AutoMapper\\IMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T13:30:45.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "WriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Repositories\\WriteRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Repositories\\WriteRepository.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Repositories\\WriteRepository.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Repositories\\WriteRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:03:37.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "Presentation\\BackEnd.Api\\Controllers\\ProjectController.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "Presentation\\BackEnd.Api\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T11:45:34.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IWriteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Interfaces\\Repositories\\IWriteRepository.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Interfaces\\Repositories\\IWriteRepository.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Interfaces\\Repositories\\IWriteRepository.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Interfaces\\Repositories\\IWriteRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:04:36.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\DTOs\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\DTOs\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\DTOs\\CategoryDto.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\DTOs\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T14:39:26.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20250918165656_update1.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Migrations\\20250918165656_update1.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Migrations\\20250918165656_update1.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Migrations\\20250918165656_update1.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Migrations\\20250918165656_update1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:56:56.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T22:43:39.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20250918170117_ilk-migration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Migrations\\20250918170117_ilk-migration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Migrations\\20250918170117_ilk-migration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Migrations\\20250918170117_ilk-migration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Migrations\\20250918170117_ilk-migration.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:01:17.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProjectTeknolojiConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectTeknolojiConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectTeknolojiConfiguration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectTeknolojiConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectTeknolojiConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBgAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:42:48.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Presentation\\BackEnd.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\appsettings.Development.json",
+              "RelativeToolTip": "Presentation\\BackEnd.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-03T21:19:39.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ProjectFileConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectFileConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectFileConfiguration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectFileConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectFileConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T23:07:55.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ProjectConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectConfiguration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T23:07:47.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FormEntryConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\FormEntryConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Configurations\\FormEntryConfiguration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\FormEntryConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Configurations\\FormEntryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T23:07:40.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BackEnd.Persistence.csproj",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\BackEnd.Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T13:33:18.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ProjectImageConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectImageConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectImageConfiguration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectImageConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Configurations\\ProjectImageConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T23:08:05.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T23:07:23.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TeknolojiConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\TeknolojiConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Configurations\\TeknolojiConfiguration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\TeknolojiConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Configurations\\TeknolojiConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:42:34.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T23:08:10.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Teknoloji.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\Teknoloji.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Entities\\Teknoloji.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\Teknoloji.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Entities\\Teknoloji.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:10:24.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ProjectTeknoloji.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\ProjectTeknoloji.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Entities\\ProjectTeknoloji.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\ProjectTeknoloji.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Entities\\ProjectTeknoloji.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:13:28.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ProjectImage.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\ProjectImage.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Entities\\ProjectImage.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\ProjectImage.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Entities\\ProjectImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T22:44:23.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAIBJwBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:48:14.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "FormEntry.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\FormEntry.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Entities\\FormEntry.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\FormEntry.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Entities\\FormEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T22:46:38.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Core\\BackEnd.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T22:45:49.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\UnitOfWorks\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\UnitOfWorks\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\UnitOfWorks\\UnitOfWork.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\UnitOfWorks\\UnitOfWork.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T09:05:16.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Registration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Registration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Registration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Registration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T10:10:46.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Interfaces\\UnitOfWorks\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Interfaces\\UnitOfWorks\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Interfaces\\UnitOfWorks\\IUnitOfWork.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Interfaces\\UnitOfWorks\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T09:05:45.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Repositories\\ReadRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Repositories\\ReadRepository.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Repositories\\ReadRepository.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Repositories\\ReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAACBjwA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:03:46.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IReadRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Interfaces\\Repositories\\IReadRepository.cs",
+              "RelativeDocumentMoniker": "Core\\BackEnd.Application\\Interfaces\\Repositories\\IReadRepository.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Core\\BackEnd.Application\\Interfaces\\Repositories\\IReadRepository.cs",
+              "RelativeToolTip": "Core\\BackEnd.Application\\Interfaces\\Repositories\\IReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAACBjwBUAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:04:15.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "FileDownloadLogConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\FileDownloadLogConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Configurations\\FileDownloadLogConfiguration.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Configurations\\FileDownloadLogConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Configurations\\FileDownloadLogConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T23:07:32.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20250917110351_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Migrations\\20250917110351_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\BackEnd.Persistence\\Migrations\\20250917110351_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Infrastructure\\BackEnd.Persistence\\Migrations\\20250917110351_InitialCreate.cs",
+              "RelativeToolTip": "Infrastructure\\BackEnd.Persistence\\Migrations\\20250917110351_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:03:52.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "appsettings.Producation.json",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\appsettings.Producation.json",
+              "RelativeDocumentMoniker": "Presentation\\BackEnd.Api\\appsettings.Producation.json",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\appsettings.Producation.json",
+              "RelativeToolTip": "Presentation\\BackEnd.Api\\appsettings.Producation.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-03T21:19:01.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Presentation\\BackEnd.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Presentation\\BackEnd.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-03T21:42:51.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "BackEnd.Api.http",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\BackEnd.Api.http",
+              "RelativeDocumentMoniker": "Presentation\\BackEnd.Api\\BackEnd.Api.http",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\BackEnd.Api.http",
+              "RelativeToolTip": "Presentation\\BackEnd.Api\\BackEnd.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-07-03T21:42:39.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Presentation\\BackEnd.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\miran\\Desktop\\FormSayfas\u0131\\API\\BackEnd\\Presentation\\BackEnd.Api\\appsettings.json",
+              "RelativeToolTip": "Presentation\\BackEnd.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-03T21:19:41.758Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
